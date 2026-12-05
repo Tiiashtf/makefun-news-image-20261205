@@ -152,12 +152,12 @@ def main():
         ("UKRAINE", "Kyiv homes hit again",
          "Russian missiles strike houses on Friday evening; two killed, "
          "12 hurt, two boys among them."),
-        ("DIPLOMACY", "Abu Dhabi talks end in stalemate",
-         "No breakthrough on Ukraine; US envoys Witkoff and Kushner head "
-         "to Moscow, then Dublin."),
+        ("PAKISTAN", "Gunmen seize hostages at mine",
+         "Militants attack Barrick's Reko Diq camp in Balochistan; "
+         "hostages include foreign nationals."),
         ("EUROPE", "Lagarde offered Davos top job",
-         "World Economic Forum board votes unanimously; ECB chief to take "
-         "over in March."),
+         "World Economic Forum board votes unanimously; Lagarde plans to "
+         "accept, pending ECB clearance."),
         ("TECHNOLOGY", "Nvidia chief grilled in Senate",
          "Huang says he quit over an affair and was reinstated; pressed "
          "on chips reaching China."),
@@ -180,8 +180,8 @@ def main():
     ty0, ty1 = 906, 980
     d.rectangle([M, ty0, W - M, ty1], fill=INK)
     ticker = ("ALSO:  China tunnel fire kills 26  •  Hong Kong convicts three "
-              "in the Abby Choi murder  •  Gunmen seize hostages at a Barrick "
-              "mine in Pakistan  •  Britain and France call a Russian "
+              "in the Abby Choi murder  •  Blast at Russia's Sarov arms centre "
+              "kills five  •  Britain and France call a Russian "
               "“Burnham–Macron transcript” a fake  •  India lifts its key rate "
               "to 6%  •  Iran says it is ready for dialogue with the US")
     para(d, M + 14, ty0 + 8, ticker, font(SANS, 17), W - 2 * M - 28, 22,
